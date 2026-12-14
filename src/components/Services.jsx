@@ -6,9 +6,9 @@ export default function Services() {
       <div className="container">
         <div className="section-head">
           <div>
-            <span className="section-kicker">Pricing</span>
+            <span className="section-kicker">تعرفه‌ها</span>
             <h2 id="services-title" className="section-title">
-              Our services
+              خدمات ما
             </h2>
           </div>
         </div>
@@ -19,7 +19,9 @@ export default function Services() {
               <div className="service-row">
                 <h3 className="service-name">{service.name}</h3>
                 <span className="service-leader" aria-hidden="true" />
-                <span className="service-price">{service.price}</span>
+                <span className="service-price" dir="ltr">
+                  {service.price}
+                </span>
               </div>
               <p className="service-desc">{service.description}</p>
             </article>

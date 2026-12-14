@@ -5,10 +5,10 @@ export default function WhyUs() {
     <section className="why" aria-labelledby="why-title">
       <div className="container">
         <h2 id="why-title" className="why-title">
-          Why us?
+          چرا ما؟
         </h2>
         <p className="why-text">
-          Professional barbering is more than just a haircut. It’s an experience.
+          آرایشگری حرفه‌ای چیزی فراتر از یک کوتاهی موست؛ یک تجربه است.
         </p>
 
         <div className="gallery">

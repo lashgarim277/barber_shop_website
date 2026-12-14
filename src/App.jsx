@@ -11,7 +11,7 @@ export default function App() {
   return (
     <>
       <a className="skip-link" href="#home">
-        Skip to content
+        رفتن به محتوا
       </a>
       <Header />
       <main>

@@ -20,7 +20,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <nav className="nav nav-desktop" aria-label="Primary">
+        <nav className="nav nav-desktop" aria-label="منوی اصلی">
           {navLinks.map((link) => (
             <a
               key={link.id}
@@ -42,7 +42,7 @@ export default function Header() {
           className="menu-toggle"
           aria-expanded={open}
           aria-controls="mobile-menu"
-          aria-label={open ? 'Close menu' : 'Open menu'}
+          aria-label={open ? 'بستن منو' : 'باز کردن منو'}
           onClick={() => setOpen((value) => !value)}
         >
           <span />
@@ -52,7 +52,7 @@ export default function Header() {
       </div>
 
       <div id="mobile-menu" className={`mobile-menu${open ? ' is-open' : ''}`}>
-        <nav className="nav-mobile" aria-label="Mobile">
+        <nav className="nav-mobile" aria-label="منوی موبایل">
           {navLinks.map((link) => (
             <a
               key={link.id}

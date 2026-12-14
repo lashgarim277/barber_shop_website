@@ -7,11 +7,11 @@ export const site = {
 
   // PLACEHOLDER — your WhatsApp number, digits only, country code first.
   whatsappNumber: '00000000000',
-  whatsappMessage: 'Hi! I would like to book an appointment.',
+  whatsappMessage: 'سلام! می‌خواهم یک نوبت رزرو کنم.',
 
   contact: {
     // PLACEHOLDER — your shop address.
-    address: 'Your Street 12, 12345 Your City',
+    address: 'خیابان نمونه، پلاک ۱۲، شهر شما',
     // PLACEHOLDER — your phone number.
     phone: '+00 000 000 000',
     phoneHref: 'tel:+00000000000',
@@ -20,74 +20,74 @@ export const site = {
     instagramUrl: 'https://www.instagram.com/',
     // PLACEHOLDER — your opening hours.
     hours: [
-      { days: 'Monday – Friday', time: '09:00 – 20:00' },
-      { days: 'Saturday', time: '09:00 – 18:00' },
-      { days: 'Sunday', time: 'Closed' },
+      { days: 'شنبه تا چهارشنبه', time: '۹:۰۰ تا ۲۰:۰۰' },
+      { days: 'پنجشنبه', time: '۹:۰۰ تا ۱۸:۰۰' },
+      { days: 'جمعه', time: 'تعطیل' },
     ],
   },
 
   features: [
     {
-      title: 'Experience',
-      text: 'Years of experience, professional techniques, and attention to every detail.',
+      title: 'تجربه',
+      text: 'سال‌ها تجربه، تکنیک‌های حرفه‌ای و توجه به تمام جزئیات.',
     },
     {
-      title: 'Friendly',
-      text: 'A welcoming atmosphere where every client feels comfortable and appreciated.',
+      title: 'صمیمیت',
+      text: 'فضایی گرم و صمیمی که هر مشتری در آن احساس راحتی و ارزشمندی کند.',
     },
     {
-      title: 'Relevance',
-      text: 'Modern styles, classic barbering, and looks that suit your personality.',
+      title: 'تناسب',
+      text: 'استایل‌های مدرن، آرایشگری کلاسیک و ظاهری که با شخصیت شما هماهنگ است.',
     },
   ],
 
   gallery: [
-    { src: '/images/gallery-1.jpg', alt: 'Barber cutting a client’s hair from behind' },
-    { src: '/images/gallery-2.jpg', alt: 'Barber shop interior with barbers at work' },
-    { src: '/images/gallery-3.jpg', alt: 'Close-up of a barber shaping a beard' },
-    { src: '/images/gallery-4.jpg', alt: 'Barber using clippers for a modern fade' },
+    { src: '/images/gallery-1.jpg', alt: 'آرایشگر در حال کوتاه کردن موی مشتری از پشت سر' },
+    { src: '/images/gallery-2.jpg', alt: 'فضای داخلی آرایشگاه با آرایشگران در حال کار' },
+    { src: '/images/gallery-3.jpg', alt: 'نمای نزدیک از فرم‌دهی ریش توسط آرایشگر' },
+    { src: '/images/gallery-4.jpg', alt: 'آرایشگر در حال استفاده از ماشین برای فید مدرن' },
   ],
 
   // PLACEHOLDER prices — replace with your own.
   services: [
     {
-      name: 'Classic Haircut',
-      description: 'Scissor cut, wash and finish, shaped to your head and hair type.',
+      name: 'کوتاهی کلاسیک',
+      description: 'برش با قیچی، شست‌وشو و فینیش، متناسب با فرم سر و نوع موی شما.',
       price: '€25',
     },
     {
-      name: 'Skin Fade',
-      description: 'Sharp graduated fade with a clean, skin-level finish.',
+      name: 'فید پوستی',
+      description: 'فید تدریجی و تمیز با فینیش کامل تا سطح پوست.',
       price: '€28',
     },
     {
-      name: 'Beard Trim',
-      description: 'Beard shaped, lined up and finished with a hot towel.',
+      name: 'اصلاح ریش',
+      description: 'فرم‌دهی و خط‌اندازی ریش و اتمام کار با حوله گرم.',
       price: '€18',
     },
     {
-      name: 'Haircut & Beard Combo',
-      description: 'The full service — haircut and beard, done in one visit.',
+      name: 'کوتاهی مو و ریش',
+      description: 'سرویس کامل؛ کوتاهی مو و اصلاح ریش در یک نوبت.',
       price: '€38',
     },
     {
-      name: 'Hair Styling',
-      description: 'Wash, blow-dry and styling for a clean look that lasts.',
+      name: 'استایل مو',
+      description: 'شست‌وشو، براشینگ و استایل برای ظاهری مرتب و ماندگار.',
       price: '€15',
     },
     {
-      name: 'Kids Haircut',
-      description: 'A patient, precise cut for our youngest clients.',
+      name: 'کوتاهی کودکان',
+      description: 'برشی صبورانه و دقیق برای کوچک‌ترین مشتری‌های ما.',
       price: '€16',
     },
   ],
 };
 
 export const navLinks = [
-  { id: 'home', label: 'Home' },
-  { id: 'services', label: 'Services' },
-  { id: 'about', label: 'About Us' },
-  { id: 'contact', label: 'Contact Us' },
+  { id: 'home', label: 'خانه' },
+  { id: 'services', label: 'خدمات' },
+  { id: 'about', label: 'درباره ما' },
+  { id: 'contact', label: 'تماس با ما' },
 ];
 
 export const bookingLink = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
