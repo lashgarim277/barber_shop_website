@@ -304,19 +304,39 @@ p {
   color: var(--white);
 }
 
-/* Hero --------------------------------------------------------------------- */
+/* Hero — scroll-scrubbed cinematic video ----------------------------------- */
 
-.hero {
+.hero-scroll {
   position: relative;
+  height: 300vh;
+  height: 300svh;
+  background: #0c0a09;
+}
+
+/* Reduced motion / video failure: a normal, static hero. */
+.hero-scroll--static {
+  height: auto;
+}
+
+.hero-sticky {
+  position: sticky;
+  top: 0;
   display: flex;
   align-items: center;
-  min-height: 640px;
-  margin-top: var(--header-h);
+  height: 100vh;
+  height: 100svh;
   overflow: hidden;
   background: #0c0a09;
 }
 
-.hero-image {
+.hero-scroll--static .hero-sticky {
+  position: relative;
+  height: auto;
+  min-height: 640px;
+}
+
+.hero-poster,
+.hero-media {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -325,29 +345,70 @@ p {
   object-position: 62% center;
 }
 
+.hero-media {
+  opacity: 0;
+  transition: opacity 0.9s ease;
+}
+
+.hero-media.is-ready {
+  opacity: 1;
+}
+
 .hero-overlay {
   position: absolute;
   inset: 0;
+  z-index: 1;
   background:
     linear-gradient(
       90deg,
-      rgba(9, 9, 9, 0.97) 0%,
-      rgba(9, 9, 9, 0.92) 30%,
-      rgba(9, 9, 9, 0.6) 56%,
-      rgba(9, 9, 9, 0.16) 88%
+      rgba(9, 9, 9, 0.88) 0%,
+      rgba(9, 9, 9, 0.7) 28%,
+      rgba(9, 9, 9, 0.32) 58%,
+      rgba(9, 9, 9, 0.05) 88%
     ),
     linear-gradient(
       180deg,
-      rgba(9, 9, 9, 0.6) 0%,
-      rgba(9, 9, 9, 0) 26%,
-      rgba(9, 9, 9, 0.45) 100%
+      rgba(9, 9, 9, 0.45) 0%,
+      rgba(9, 9, 9, 0) 24%,
+      rgba(9, 9, 9, 0.35) 100%
     );
 }
 
 .hero-content {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   padding-block: 90px;
+  will-change: opacity, transform;
+}
+
+.hero-loading {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  height: 1px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.hero-loading::after {
+  content: '';
+  display: block;
+  width: 25%;
+  height: 100%;
+  background: var(--bronze);
+  animation: hero-loading 1.4s ease-in-out infinite;
+}
+
+@keyframes hero-loading {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(400%);
+  }
 }
 
 .hero-title {
@@ -756,7 +817,7 @@ p {
     display: flex;
   }
 
-  .hero {
+  .hero-scroll--static .hero-sticky {
     min-height: 560px;
   }
 
