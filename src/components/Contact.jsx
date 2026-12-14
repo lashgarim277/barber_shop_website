@@ -7,32 +7,34 @@ export default function Contact() {
     <section id="contact" className="contact" aria-labelledby="contact-title">
       <div className="container contact-grid">
         <div className="contact-info">
-          <span className="section-kicker">Visit us</span>
+          <span className="section-kicker">به ما سر بزنید</span>
           <h2 id="contact-title" className="section-title">
-            Contact us
+            تماس با ما
           </h2>
 
           <dl className="details">
             <div className="detail">
-              <dt>Address</dt>
+              <dt>آدرس</dt>
               <dd>{contact.address}</dd>
             </div>
             <div className="detail">
-              <dt>Phone</dt>
+              <dt>تلفن</dt>
               <dd>
-                <a href={contact.phoneHref}>{contact.phone}</a>
+                <a href={contact.phoneHref} dir="ltr">
+                  {contact.phone}
+                </a>
               </dd>
             </div>
             <div className="detail">
-              <dt>Instagram</dt>
+              <dt>اینستاگرام</dt>
               <dd>
-                <a href={contact.instagramUrl} target="_blank" rel="noreferrer">
+                <a href={contact.instagramUrl} target="_blank" rel="noreferrer" dir="ltr">
                   {contact.instagram}
                 </a>
               </dd>
             </div>
             <div className="detail">
-              <dt>Opening hours</dt>
+              <dt>ساعات کاری</dt>
               <dd>
                 <ul className="hours">
                   {contact.hours.map((entry) => (
@@ -48,10 +50,10 @@ export default function Contact() {
         </div>
 
         <div className="booking">
-          <span className="section-kicker">Booking</span>
-          <h3 className="booking-title">Ready for a fresh cut?</h3>
+          <span className="section-kicker">نوبت‌گیری</span>
+          <h3 className="booking-title">آماده یک ظاهر تازه هستید؟</h3>
           <p className="booking-text">
-            Message us on WhatsApp and we’ll lock in your chair.
+            در واتساپ به ما پیام بدهید تا صندلی‌تان را رزرو کنیم.
           </p>
           <a
             className="btn btn-primary btn-block"
@@ -59,14 +61,14 @@ export default function Contact() {
             target="_blank"
             rel="noreferrer"
           >
-            Book an appointment
+            رزرو نوبت
           </a>
 
           <a className="map" href={mapLink} target="_blank" rel="noreferrer">
-            <span className="map-label">Find us on Google Maps</span>
+            <span className="map-label">ما را در گوگل مپ پیدا کنید</span>
             <span className="map-address">{contact.address}</span>
             <span className="map-arrow" aria-hidden="true">
-              →
+              ←
             </span>
           </a>
         </div>

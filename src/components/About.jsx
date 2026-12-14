@@ -5,22 +5,21 @@ export default function About() {
         <figure className="about-media">
           <img
             src="/images/about.jpg"
-            alt="Barber working on a client’s haircut inside the barber shop"
+            alt="آرایشگر در حال کوتاهی موی مشتری در آرایشگاه"
             loading="lazy"
             decoding="async"
           />
         </figure>
 
         <div className="about-body">
-          <span className="section-kicker">About us</span>
+          <span className="section-kicker">درباره ما</span>
           <h2 id="about-title" className="section-title">
-            About our barbershop
+            درباره آرایشگاه ما
           </h2>
           <p>
-            We believe every haircut should reflect individuality, confidence, and
-            personal style. Our goal is to provide professional grooming services in a
-            welcoming atmosphere, combining traditional barbering techniques with
-            modern styles.
+            ما معتقدیم هر کوتاهی مو باید بازتاب فردیت، اعتماد به نفس و استایل شخصی
+            باشد. هدف ما ارائه خدمات آرایشی حرفه‌ای در فضایی گرم و صمیمی است؛ با ترکیب
+            تکنیک‌های آرایشگری سنتی و استایل‌های مدرن.
           </p>
         </div>
       </div>

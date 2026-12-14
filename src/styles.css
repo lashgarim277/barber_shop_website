@@ -13,8 +13,9 @@
   --line-soft: rgba(255, 255, 255, 0.07);
   --header-h: 72px;
   --container: 1280px;
-  --font-display: 'Oswald', 'Bebas Neue', 'Arial Narrow', Impact, sans-serif;
-  --font-body: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Vazirmatn', 'Oswald', 'Arial Narrow', sans-serif;
+  --font-body: 'Vazirmatn', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-brand: 'Oswald', 'Bebas Neue', 'Arial Narrow', Impact, sans-serif;
 }
 
 *,
@@ -35,7 +36,7 @@ body {
   color: var(--white);
   font-family: var(--font-body);
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -53,7 +54,7 @@ h1,
 h2,
 h3 {
   margin: 0;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 p {
@@ -75,14 +76,14 @@ p {
 .skip-link {
   position: absolute;
   top: -100px;
-  left: 16px;
+  inset-inline-start: 16px;
   z-index: 200;
   padding: 12px 20px;
   background: var(--white);
   color: var(--bg);
   font-family: var(--font-display);
   font-size: 12px;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 
@@ -95,9 +96,9 @@ p {
 .section-kicker {
   display: block;
   font-family: var(--font-display);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   color: var(--bronze);
 }
@@ -106,8 +107,8 @@ p {
   margin-top: 10px;
   font-family: var(--font-display);
   font-size: clamp(26px, 3vw, 40px);
-  line-height: 1.1;
-  letter-spacing: 0.04em;
+  line-height: 1.35;
+  letter-spacing: normal;
   text-transform: uppercase;
 }
 
@@ -124,7 +125,7 @@ p {
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   cursor: pointer;
   transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease;
@@ -186,7 +187,7 @@ p {
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 500;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #cfcfcf;
   transition: color 0.2s ease;
@@ -201,7 +202,7 @@ p {
   height: 1px;
   background: var(--white);
   transform: scaleX(0);
-  transform-origin: left;
+  transform-origin: right;
   transition: transform 0.25s ease;
 }
 
@@ -219,7 +220,7 @@ p {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  font-family: var(--font-display);
+  font-family: var(--font-brand);
   font-size: clamp(20px, 1.9vw, 24px);
   font-weight: 700;
   line-height: 1;
@@ -232,7 +233,7 @@ p {
   flex-direction: column;
   justify-content: center;
   gap: 6px;
-  margin-left: auto;
+  margin-inline-start: auto;
   width: 44px;
   height: 44px;
   padding: 0;
@@ -245,7 +246,7 @@ p {
   display: block;
   width: 24px;
   height: 1.5px;
-  margin-left: auto;
+  margin-inline-start: auto;
   background: var(--white);
   transition: transform 0.25s ease, opacity 0.2s ease;
 }
@@ -295,7 +296,7 @@ p {
   border-bottom: 1px solid var(--line-soft);
   font-family: var(--font-display);
   font-size: 15px;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #d5d5d5;
 }
@@ -342,7 +343,7 @@ p {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 62% center;
+  object-position: 38% center;
 }
 
 .hero-media {
@@ -360,7 +361,7 @@ p {
   z-index: 1;
   background:
     linear-gradient(
-      90deg,
+      270deg,
       rgba(9, 9, 9, 0.88) 0%,
       rgba(9, 9, 9, 0.7) 28%,
       rgba(9, 9, 9, 0.32) 58%,
@@ -412,12 +413,12 @@ p {
 }
 
 .hero-title {
-  max-width: 15ch;
+  max-width: 760px;
   font-family: var(--font-display);
-  font-size: clamp(38px, 5.2vw, 74px);
-  font-weight: 600;
-  line-height: 1.03;
-  letter-spacing: 0.015em;
+  font-size: clamp(32px, 4.6vw, 64px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: normal;
   text-transform: uppercase;
 }
 
@@ -451,7 +452,8 @@ p {
 .feature h3 {
   font-family: var(--font-display);
   font-size: clamp(19px, 1.6vw, 23px);
-  letter-spacing: 0.07em;
+  line-height: 1.45;
+  letter-spacing: normal;
   text-transform: uppercase;
 }
 
@@ -473,7 +475,7 @@ p {
 .why-title {
   font-family: var(--font-display);
   font-size: clamp(26px, 2.8vw, 38px);
-  letter-spacing: 0.06em;
+  letter-spacing: normal;
   text-transform: uppercase;
 }
 
@@ -548,7 +550,7 @@ p {
   font-family: var(--font-display);
   font-size: clamp(16px, 1.35vw, 19px);
   font-weight: 500;
-  letter-spacing: 0.07em;
+  letter-spacing: normal;
   text-transform: uppercase;
 }
 
@@ -559,9 +561,10 @@ p {
 }
 
 .service-price {
+  direction: ltr;
   font-family: var(--font-display);
   font-size: clamp(16px, 1.35vw, 19px);
-  letter-spacing: 0.04em;
+  letter-spacing: normal;
   transition: color 0.2s ease;
 }
 
@@ -636,8 +639,8 @@ p {
 
 .detail dt {
   font-family: var(--font-display);
-  font-size: 11px;
-  letter-spacing: 0.24em;
+  font-size: 12px;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -683,7 +686,7 @@ p {
   margin-top: 10px;
   font-family: var(--font-display);
   font-size: clamp(20px, 2vw, 26px);
-  letter-spacing: 0.05em;
+  letter-spacing: normal;
   text-transform: uppercase;
 }
 
@@ -715,7 +718,7 @@ p {
 .map-label {
   font-family: var(--font-display);
   font-size: 11px;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 
@@ -768,7 +771,7 @@ p {
 .footer-contact span {
   font-family: var(--font-display);
   font-size: 12px;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #bdbdbd;
   transition: color 0.2s ease;
@@ -826,13 +829,13 @@ p {
   }
 
   .hero-title {
-    max-width: 12ch;
-    font-size: clamp(34px, 8.4vw, 54px);
+    max-width: none;
+    font-size: clamp(30px, 7.6vw, 46px);
   }
 
   .hero-overlay {
     background:
-      linear-gradient(90deg, rgba(9, 9, 9, 0.95) 0%, rgba(9, 9, 9, 0.78) 60%, rgba(9, 9, 9, 0.4) 100%),
+      linear-gradient(270deg, rgba(9, 9, 9, 0.95) 0%, rgba(9, 9, 9, 0.78) 60%, rgba(9, 9, 9, 0.4) 100%),
       linear-gradient(180deg, rgba(9, 9, 9, 0.55) 0%, rgba(9, 9, 9, 0.3) 100%);
   }
 

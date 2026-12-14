@@ -47,7 +47,7 @@ export default function Hero() {
         <img
           className="hero-poster"
           src={POSTER_IMAGE}
-          alt="Barber trimming a client’s beard with scissors"
+          alt="آرایشگر در حال اصلاح ریش مشتری با قیچی"
           fetchpriority="high"
           decoding="async"
         />
@@ -73,20 +73,20 @@ export default function Hero() {
 
         <div className="container hero-content" ref={contentRef}>
           <h1 id="hero-title" className="hero-title">
-            Real men go to
+            مردان واقعی
             <br />
-            real barbers
+            به آرایشگر واقعی می‌روند
           </h1>
           <p className="hero-text">
-            Precision cuts. Classic styles. Modern grooming. Experience professional
-            barbering tailored to you.
+            برش دقیق، استایل کلاسیک و آرایش مدرن؛ آرایشگری حرفه‌ای متناسب با شما را
+            تجربه کنید.
           </p>
           <div className="hero-actions">
             <a className="btn btn-primary" href="#services">
-              Pricing
+              تعرفه‌ها
             </a>
             <a className="btn btn-outline" href="#contact">
-              Contact
+              تماس
             </a>
           </div>
         </div>
